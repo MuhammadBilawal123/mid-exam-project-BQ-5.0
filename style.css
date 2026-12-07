@@ -276,4 +276,9 @@ footer {
     .about {
         margin: 0 20px;
     }
+
+    header {
+        flex-wrap: wrap;
+    }
+
 }
